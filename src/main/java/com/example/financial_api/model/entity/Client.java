@@ -43,10 +43,10 @@ public class Client {
     public void setCpf(String cpf) {
         this.cpf = cpf;
     }
-    public LocalDate getbirthDate() {
+    public LocalDate getBirthDate() {
         return birthDate;
     }
-    public void setbirthDate(LocalDate birthDate) {
+    public void setBirthDate(LocalDate birthDate) {
         this.birthDate = birthDate;
     }
     public Client() {
