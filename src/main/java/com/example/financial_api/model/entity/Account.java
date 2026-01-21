@@ -4,7 +4,7 @@ import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.index.Indexed;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-import com.example.financial_api.model.entity.enums.AccountType;
+import com.example.financial_api.model.enums.Type;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -24,12 +24,12 @@ public class Account {
     @NotBlank
     private String clientId;
     private Double balance;
-    private AccountType accountType;
+    private Type accountType;
 
     public Account() {
     }
 
-    public Account(Integer accountNumber, String clientId, Double balance, AccountType accountType) {
+    public Account(Integer accountNumber, String clientId, Double balance, Type accountType) {
         this.accountNumber = accountNumber;
         this.clientId = clientId;
         this.balance = balance;
@@ -68,11 +68,11 @@ public class Account {
         this.balance = balance;
     }
 
-    public AccountType getAccountType() {
+    public Type getAccountType() {
         return accountType;
     }
 
-    public void setAccountType(AccountType accountType) {
+    public void setAccountType(Type accountType) {
         this.accountType = accountType;
     }
 

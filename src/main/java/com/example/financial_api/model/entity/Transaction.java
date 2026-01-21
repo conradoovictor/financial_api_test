@@ -5,7 +5,7 @@ import java.time.Instant;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-import com.example.financial_api.model.entity.enums.AccountType;
+import com.example.financial_api.model.enums.Type;
 
 @Document(collection="transactions")
 public class Transaction {
@@ -16,13 +16,13 @@ public class Transaction {
     private String accOrigin;
     private String accDestiny;
     private Double value;
-    private AccountType transactionType;
+    private Type transactionType;
     private Instant transactionInstant;
 
     public Transaction() {
     }
 
-    public Transaction(String accOrigin, String accDestiny, Double value, AccountType transactionType,
+    public Transaction(String accOrigin, String accDestiny, Double value, Type transactionType,
             Instant transactionInstant) {
         this.accOrigin = accOrigin;
         this.accDestiny = accDestiny;
@@ -63,11 +63,11 @@ public class Transaction {
         this.value = value;
     }
 
-    public AccountType getTransactionType() {
+    public Type getTransactionType() {
         return transactionType;
     }
 
-    public void setTransactionType(AccountType transactionType) {
+    public void setTransactionType(Type transactionType) {
         this.transactionType = transactionType;
     }
 

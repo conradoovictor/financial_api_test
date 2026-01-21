@@ -1,16 +1,16 @@
-package com.example.financial_api.model.entity.enums;
+package com.example.financial_api.model.enums;
 
 import com.fasterxml.jackson.annotation.JsonCreator;
 
-public enum AccountType {
+public enum Type {
 
     CORRENTE,
     DEPOSITO,
     TRANSFERENCIA;
 
     @JsonCreator
-    public static AccountType fromString(String value) {
-        return value == null ? null : AccountType.valueOf(value.toUpperCase());
+    public static Type fromString(String value) {
+        return value == null ? null : Type.valueOf(value.toUpperCase());
     }
 
 }

@@ -1,8 +1,9 @@
-package com.example.financial_api.model.dto;
+package com.example.financial_api.dto;
+
+import com.example.financial_api.model.enums.Type;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
-import com.example.financial_api.model.entity.enums.Type;
 
 
 public class AccountRequestDTO {
@@ -11,5 +12,22 @@ public class AccountRequestDTO {
     private String clientId;
 
     @NotNull
-    private Type accountType; 
+    private Type accountType;
+
+    public String getClientId() {
+        return clientId;
+    }
+
+    public void setClientId(String clientId) {
+        this.clientId = clientId;
+    }
+
+    public Type getAccountType() {
+        return accountType;
+    }
+
+    public void setAccountType(Type accountType) {
+        this.accountType = accountType;
+    } 
+    
 }
